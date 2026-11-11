@@ -78,7 +78,6 @@ yarn-error.log
 !.env.example
 
 # Editor/OS
-.vscode/
 Thumbs.db
 
 # Caches / build artifacts
